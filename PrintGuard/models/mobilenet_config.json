@@ -1,0 +1,17 @@
+{
+  "class_names": [
+    "Good",
+    "Under-Extrusion",
+    "Stringing",
+    "Spaghetti"
+  ],
+  "class_map": {
+    "0": "Good",
+    "1": "Under-Extrusion",
+    "2": "Stringing",
+    "3": "Spaghetti"
+  },
+  "input_size": 224,
+  "num_classes": 4,
+  "model": "mobilenet_v3_large"
+}

@@ -1,0 +1,41 @@
+{
+  "bambu": {
+    "ip": "",
+    "serial": "",
+    "access_code": "",
+    "camera_stale_seconds": 30.0,
+    "auto_reconnect": true,
+    "reconnect_interval": 15.0
+  },
+  "mqtt": {
+    "enabled": true,
+    "host": "localhost",
+    "port": 1883,
+    "username": "",
+    "password": "",
+    "base_topic": "printguard",
+    "telemetry_interval": 1.0
+  },
+  "http": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "jpeg_quality": 80,
+    "stream_fps_cap": 15.0,
+    "cors_origins": "*",
+    "api_token": ""
+  },
+  "detection": {
+    "default_method": 1,
+    "run_all_methods": true,
+    "m1_persist_seconds": 5.0,
+    "m1_yolo_conf": 0.25,
+    "m2_confirm_count": 10,
+    "m2_min_hold_time": 1.5,
+    "m3_conf": 0.30
+  },
+  "safety": {
+    "auto_pause": true,
+    "pause_cooldown": 60.0,
+    "dry_run": false
+  }
+}

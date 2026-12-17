@@ -1,0 +1,21 @@
+# ── runtime: the edge node ───────────────────────────────────────────
+# Every model runs on onnxruntime — no torch, no ultralytics at runtime.
+onnxruntime>=1.20
+numpy>=1.24
+opencv-python>=4.8
+Flask>=3.0
+flask-cors>=4.0
+paho-mqtt>=2.0
+bambulabs-api>=2.6        # Bambu Lab camera + MQTT session
+
+# ── development tools ───────────────────────────────────────────────
+amqtt>=0.12               # tools/dev_broker.py — MQTT on 1883 + websocket 9001
+cryptography>=41          # tools/bambu_simulator.py — TLS certificate for the simulated printer
+
+# ── conversion only (tools/convert_*.py) ────────────────────────────
+# Needed once to turn the .pt checkpoints into ONNX, and by
+# ../test_ssdlite_realtime.py. Not required to run the edge node.
+# torch>=2.0
+# torchvision>=0.15
+# onnx>=1.15
+# onnxscript>=0.7           # torch 2.9+ ONNX exporter backend

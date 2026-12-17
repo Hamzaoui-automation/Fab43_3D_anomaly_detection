@@ -1,0 +1,66 @@
+Step 1 — Open a terminal
+Open PowerShell (or use the terminal in this app).
+
+Step 2 — Go to the project folder
+
+cd C:\Users\ASUS\Desktop\Fab43
+
+Step 3 — Decide: real printer or simulator?
+
+If your Bambu printer is powered on and connected to the same Wi-Fi as this PC → use the real printer command (Step 4a).
+If you don't have the printer available right now → use the simulator command (Step 4b).
+
+Step 4a — Launch with the real printer
+
+.\start-all.ps1
+
+This starts in dry-run mode (safe — it will never send commands to the printer, only detect and log).
+
+Step 4b — Launch with the simulator (no printer needed)
+
+.\start-all.ps1 -Simulator
+
+Step 4c — If you want the printer to actually be pausable/controllable, add -Armed to either command:
+
+.\start-all.ps1 -Armed
+
+or
+
+.\start-all.ps1 -Simulator -Armed
+
+Only do this once you've verified everything works safely in dry-run first.
+
+Step 5 — Wait for it to finish starting
+It opens 4 (or 5, with the simulator) separate PowerShell windows — one per service — and waits for each to be ready. You'll see:
+
+===================================================================
+  Everything is up
+===================================================================
+  Dashboard   http://localhost:3000
+  Edge node   http://localhost:8080
+
+Step 6 — Open the dashboard
+Go to http://localhost:3000 in your browser.
+
+Step 7 — Sign in
+Use the demo account:
+
+Email: demo@printsight.local
+Password: demo1234
+
+Step 8 — Connect the printer
+
+Click Connect Node
+Choose Bambu Lab printer (LAN mode)
+Enter:
+IP address
+Serial number
+Access code
+(for the real printer, these are on the printer screen under Settings; for the simulator, use 127.0.0.1 / 01S00SIM0000001 / 12345678)
+Click Verify & connect and watch the checklist run through 6 checks.
+
+Step 9 — View the live feed
+Once all checks pass, you'll see the live detection feeds (all 3 solutions) and live printer parameters (temperatures, progress, etc.) automatically.
+
+Step 10 — To stop everything
+Just close the PowerShell windows that were opened (or press Ctrl+C in each one).

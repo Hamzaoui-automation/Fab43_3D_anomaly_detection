@@ -1,0 +1,11 @@
+{
+  "class_names": [
+    "Spaghetti",
+    "Stringing",
+    "Warping",
+    "Under-Extrusion"
+  ],
+  "input_size": 320,
+  "arch": "ssdlite320_mobilenet_v3_large",
+  "note": "boxes are in INPUT_SIZE x INPUT_SIZE coordinates"
+}
